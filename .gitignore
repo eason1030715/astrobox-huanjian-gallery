@@ -1,0 +1,4 @@
+/target
+*.cwasm
+*.cwasm4
+.DS_Store
